@@ -1,0 +1,85 @@
+[2026-03-13 09:04:36.318][INFO][R2AIBot] Логгер инициализирован для модуля 'R2AIBot'
+[2026-03-13 09:04:36.318][INFO][R2AIBot] ============================================================
+[2026-03-13 09:04:36.318][INFO][R2AIBot] ЗАПУСК R2 ONLINE AI БОТА (НЕЙРОСЕТЬ YOLO)
+[2026-03-13 09:04:36.318][INFO][R2AIBot] ============================================================
+[2026-03-13 09:04:36.318][WARNING][R2AIBot] ⚠ CUDA не найдена, будет использован CPU
+[2026-03-13 09:04:36.318][WARNING][R2AIBot]   Обучение будет медленным!
+[2026-03-13 09:04:36.318][INFO][R2AIBot] Инициализация захвата экрана...
+[2026-03-13 09:04:36.347][INFO][R2AIBot] Инициализация обработчика изображений...
+[2026-03-13 09:04:36.359][INFO][R2AIBot] Загрузка нейросети YOLO...
+[2026-03-13 09:04:39.184][INFO][R2AIBot] Инициализация контроллера...
+[2026-03-13 09:04:39.185][INFO][R2AIBot] Инициализация стратегий...
+[2026-03-13 09:04:39.186][INFO][R2AIBot] Инициализация FSM...
+[2026-03-13 09:04:39.187][SUCCESS][R2AIBot] ✓ Все компоненты успешно инициализированы
+[2026-03-13 09:04:39.187][INFO][R2AIBot] ============================================================
+[2026-03-13 09:04:39.301][INFO][R2AIBot] Hotkey pause: f8
+[2026-03-13 09:04:39.301][INFO][R2AIBot] Hotkey stop: f9
+[2026-03-13 09:04:39.301][INFO][R2AIBot] Hotkey screenshot: f10
+[2026-03-13 09:04:39.301][INFO][R2AIBot] Hotkey record: f7
+[2026-03-13 09:04:39.302][INFO][R2AIBot] 🚀 Запуск основного цикла...
+[2026-03-13 09:04:39.302][INFO][R2AIBot] Для остановки нажмите Ctrl+C
+[2026-03-13 09:04:39.321][WARNING][R2AIBot] Окно игры не в фокусе. Автопауза.
+[2026-03-13 09:04:40.320][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 203.5ms | Capture: 32.5ms | Detect: 51.6ms | Process: 67.0ms
+[2026-03-13 09:04:41.515][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 201.1ms | Capture: 33.4ms | Detect: 48.5ms | Process: 65.6ms
+[2026-03-13 09:04:42.714][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 200.6ms | Capture: 34.5ms | Detect: 47.3ms | Process: 64.7ms
+[2026-03-13 09:04:43.847][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 197.5ms | Capture: 32.8ms | Detect: 46.3ms | Process: 63.5ms
+[2026-03-13 09:04:45.008][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 196.7ms | Capture: 32.4ms | Detect: 46.0ms | Process: 63.2ms
+[2026-03-13 09:04:46.124][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.9ms | Capture: 31.7ms | Detect: 45.2ms | Process: 62.3ms
+[2026-03-13 09:04:47.277][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.4ms | Capture: 31.6ms | Detect: 45.0ms | Process: 62.0ms
+[2026-03-13 09:04:48.419][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.9ms | Capture: 30.7ms | Detect: 45.3ms | Process: 62.4ms
+[2026-03-13 09:04:49.578][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 31.0ms | Detect: 45.2ms | Process: 62.1ms
+[2026-03-13 09:04:50.716][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.4ms | Capture: 30.6ms | Detect: 45.2ms | Process: 62.1ms
+[2026-03-13 09:04:51.867][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.2ms | Capture: 30.3ms | Detect: 45.3ms | Process: 62.3ms
+[2026-03-13 09:04:53.039][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.2ms | Capture: 30.2ms | Detect: 45.4ms | Process: 62.4ms
+[2026-03-13 09:04:54.322][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.8ms | Capture: 31.6ms | Detect: 45.4ms | Process: 62.6ms
+[2026-03-13 09:04:55.492][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.8ms | Capture: 31.5ms | Detect: 45.6ms | Process: 62.8ms
+[2026-03-13 09:04:56.649][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.7ms | Capture: 31.5ms | Detect: 45.5ms | Process: 62.7ms
+[2026-03-13 09:04:57.798][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.5ms | Capture: 31.3ms | Detect: 45.5ms | Process: 62.6ms
+[2026-03-13 09:04:58.970][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.5ms | Capture: 31.3ms | Detect: 45.5ms | Process: 62.7ms
+[2026-03-13 09:05:00.114][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.3ms | Capture: 31.0ms | Detect: 45.6ms | Process: 62.8ms
+[2026-03-13 09:05:01.279][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.3ms | Capture: 30.8ms | Detect: 45.6ms | Process: 63.0ms
+[2026-03-13 09:05:02.433][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.2ms | Capture: 30.5ms | Detect: 45.7ms | Process: 63.2ms
+[2026-03-13 09:05:03.598][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 30.3ms | Detect: 45.6ms | Process: 63.2ms
+[2026-03-13 09:05:04.762][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.6ms | Capture: 29.9ms | Detect: 45.6ms | Process: 63.3ms
+[2026-03-13 09:05:05.953][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.5ms | Capture: 29.5ms | Detect: 45.8ms | Process: 63.6ms
+[2026-03-13 09:05:07.159][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.1ms | Capture: 29.7ms | Detect: 46.1ms | Process: 64.1ms
+[2026-03-13 09:05:08.280][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 29.4ms | Detect: 46.1ms | Process: 64.0ms
+[2026-03-13 09:05:09.420][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.9ms | Capture: 29.4ms | Detect: 46.2ms | Process: 64.3ms
+[2026-03-13 09:05:10.575][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.0ms | Capture: 29.4ms | Detect: 46.2ms | Process: 64.3ms
+[2026-03-13 09:05:11.736][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.1ms | Capture: 29.6ms | Detect: 46.2ms | Process: 64.2ms
+[2026-03-13 09:05:12.903][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.2ms | Capture: 29.5ms | Detect: 46.2ms | Process: 64.4ms
+[2026-03-13 09:05:14.070][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.4ms | Capture: 29.8ms | Detect: 46.2ms | Process: 64.4ms
+[2026-03-13 09:05:15.231][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.5ms | Capture: 29.9ms | Detect: 46.1ms | Process: 64.3ms
+[2026-03-13 09:05:16.398][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.6ms | Capture: 30.0ms | Detect: 46.1ms | Process: 64.3ms
+[2026-03-13 09:05:17.554][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.5ms | Capture: 29.0ms | Detect: 46.0ms | Process: 64.2ms
+[2026-03-13 09:05:18.738][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.6ms | Capture: 29.1ms | Detect: 45.9ms | Process: 64.3ms
+[2026-03-13 09:05:19.913][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 29.1ms | Detect: 46.0ms | Process: 64.4ms
+[2026-03-13 09:05:21.029][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.5ms | Capture: 28.8ms | Detect: 46.0ms | Process: 64.4ms
+[2026-03-13 09:05:22.140][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.0ms | Capture: 28.6ms | Detect: 45.9ms | Process: 64.1ms
+[2026-03-13 09:05:23.188][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 28.9ms | Detect: 46.1ms | Process: 64.6ms
+[2026-03-13 09:05:24.382][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.1ms | Capture: 29.2ms | Detect: 46.2ms | Process: 64.6ms
+[2026-03-13 09:05:25.549][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.2ms | Capture: 29.4ms | Detect: 46.2ms | Process: 64.5ms
+[2026-03-13 09:05:26.679][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.9ms | Capture: 29.3ms | Detect: 46.1ms | Process: 64.3ms
+[2026-03-13 09:05:27.812][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.5ms | Capture: 29.1ms | Detect: 46.0ms | Process: 64.1ms
+[2026-03-13 09:05:28.932][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.1ms | Capture: 29.0ms | Detect: 45.7ms | Process: 63.8ms
+[2026-03-13 09:05:30.097][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 192.8ms | Capture: 29.0ms | Detect: 45.5ms | Process: 63.5ms
+[2026-03-13 09:05:31.246][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 192.9ms | Capture: 28.9ms | Detect: 45.5ms | Process: 63.6ms
+[2026-03-13 09:05:32.361][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 192.7ms | Capture: 28.7ms | Detect: 45.6ms | Process: 63.7ms
+[2026-03-13 09:05:33.518][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 192.6ms | Capture: 28.6ms | Detect: 45.6ms | Process: 63.8ms
+[2026-03-13 09:05:34.703][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.0ms | Capture: 28.8ms | Detect: 45.6ms | Process: 63.9ms
+[2026-03-13 09:05:35.705][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.2ms | Capture: 28.8ms | Detect: 45.8ms | Process: 64.1ms
+[2026-03-13 09:05:36.885][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.2ms | Capture: 28.7ms | Detect: 45.8ms | Process: 64.2ms
+[2026-03-13 09:05:37.900][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.6ms | Capture: 28.8ms | Detect: 45.9ms | Process: 64.4ms
+[2026-03-13 09:05:39.104][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.0ms | Capture: 29.1ms | Detect: 46.0ms | Process: 64.5ms
+[2026-03-13 09:05:39.500][INFO][R2AIBot] Actions/min: none | Errors/min: 0
+[2026-03-13 09:05:40.272][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.1ms | Capture: 29.1ms | Detect: 46.1ms | Process: 64.6ms
+[2026-03-13 09:05:41.381][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.6ms | Capture: 28.9ms | Detect: 46.0ms | Process: 64.4ms
+[2026-03-13 09:05:42.537][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.4ms | Capture: 28.8ms | Detect: 45.9ms | Process: 64.3ms
+[2026-03-13 09:05:43.694][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.4ms | Capture: 28.9ms | Detect: 45.8ms | Process: 64.2ms
+[2026-03-13 09:05:44.859][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 194.0ms | Capture: 29.3ms | Detect: 45.8ms | Process: 64.3ms
+[2026-03-13 09:05:46.023][INFO][R2AIBot] State: buffing | Mode: PAUSED | Loop: 193.8ms | Capture: 29.4ms | Detect: 45.7ms | Process: 64.1ms
+[2026-03-13 09:05:46.575][INFO][R2AIBot] 
+🛑 Получен сигнал остановки
+[2026-03-13 09:05:46.575][INFO][R2AIBot] Очистка ресурсов...
+[2026-03-13 09:05:46.575][SUCCESS][R2AIBot] ✓ Бот остановлен
+[2026-03-13 09:05:46.575][INFO][R2AIBot] ============================================================
